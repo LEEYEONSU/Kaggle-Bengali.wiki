@@ -25,3 +25,5 @@
 
 ## hyperparameter
 - grid search 할 수 있는 코드를 짜면 좋을 것 같다. (or wandb sweep)
+
+## 제출형식 csv 만들기
