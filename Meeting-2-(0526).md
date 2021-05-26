@@ -17,7 +17,7 @@
 - https://github.com/rwightman/pytorch-image-models
 - pretrained
 
-1. wide-resnet
+1. [wide-resnet](https://arxiv.org/abs/1605.07146)
 
 2. efficientnet
 
