@@ -7,6 +7,9 @@
 - 이미지 정사각형으로 줄지? 아니면 직사각형으로 할지
 - our channel x1 -> channel: 3
 
+## Transformer
+- scriptable transform
+
 ## tensorboard
 - 연수 
 - 성준이가 코드 있으면 찾아서 주기
